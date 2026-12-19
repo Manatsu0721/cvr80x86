@@ -1,0 +1,802 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1126 &-8218679167649087761
+PackedAssets:
+  m_ShortPath: BuildPlayer-VRCDefaultWorldScene.sharedAssets
+  m_Overhead: 93115
+  m_Contents:
+  - fileID: 1
+    classID: 150
+    packedSize: 37
+    offset: 93808
+    sourceAssetGUID: 00000000000000000000000000000000
+    buildTimeAssetPath: 
+  - fileID: 2
+    classID: 142
+    packedSize: 212
+    offset: 93848
+    sourceAssetGUID: 00000000000000000000000000000000
+    buildTimeAssetPath: 
+  - fileID: 3
+    classID: 21
+    packedSize: 912
+    offset: 94064
+    sourceAssetGUID: efb739fb0f1b06f418e5e58a072ccb9e
+    buildTimeAssetPath: Assets/Scenes/VRCDefaultWorldScene/GridFloor_udon.mat
+  - fileID: 4
+    classID: 21
+    packedSize: 696
+    offset: 94976
+    sourceAssetGUID: f0b09e9322105974bb4babff1dd45ca2
+    buildTimeAssetPath: Assets/Scenes/VRCDefaultWorldScene/SKY_UdonLab.mat
+  - fileID: 5
+    classID: 21
+    packedSize: 1464
+    offset: 95672
+    sourceAssetGUID: 8d3d8704dc0acc64ababc7c4712d3cb7
+    buildTimeAssetPath: Assets/_Nix/vm_mat.mat
+  - fileID: 6
+    classID: 21
+    packedSize: 160
+    offset: 97136
+    sourceAssetGUID: 77c1f754b5a062744b5aecac1b7bacf2
+    buildTimeAssetPath: Assets/_Nix/vm_test_display.mat
+  - fileID: 7
+    classID: 28
+    packedSize: 14123132
+    offset: 97296
+    sourceAssetGUID: 3493f7528e90c83459c3da7ad8df1c6a
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.g.png
+  - fileID: 8
+    classID: 28
+    packedSize: 14123132
+    offset: 14220432
+    sourceAssetGUID: 3ae072c7edbd89642952bc3bf59dbc83
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.b.png
+  - fileID: 9
+    classID: 28
+    packedSize: 14123132
+    offset: 28343568
+    sourceAssetGUID: 3e8b18a896196e34f908356152183b5d
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.r.png
+  - fileID: 10
+    classID: 28
+    packedSize: 8316
+    offset: 42466704
+    sourceAssetGUID: 4af0049370f6afa41b8233f89186f171
+    buildTimeAssetPath: Assets/_Nix/rvc/data/bare.g.png
+  - fileID: 11
+    classID: 28
+    packedSize: 8316
+    offset: 42475024
+    sourceAssetGUID: 4c9d5f02a55e80848bcf79927b7f02b3
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.b.png
+  - fileID: 12
+    classID: 28
+    packedSize: 14123132
+    offset: 42483344
+    sourceAssetGUID: 623a4d94f4925cc43ac5b58f51eab204
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.a.png
+  - fileID: 13
+    classID: 28
+    packedSize: 8316
+    offset: 56606480
+    sourceAssetGUID: 6b4ce7b6fa11b5f4b8133fd58be4e862
+    buildTimeAssetPath: Assets/_Nix/rvc/data/bare.b.png
+  - fileID: 14
+    classID: 28
+    packedSize: 8316
+    offset: 56614800
+    sourceAssetGUID: 8c5c09ea7dd038a479903123a2d44e6b
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.r.png
+  - fileID: 15
+    classID: 28
+    packedSize: 8316
+    offset: 56623120
+    sourceAssetGUID: 9f20f03e60d52a54fa937b3aaddb8b6d
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.a.png
+  - fileID: 16
+    classID: 28
+    packedSize: 8316
+    offset: 56631440
+    sourceAssetGUID: ae4a4c8d48256a54d911bdd382e9b0da
+    buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.g.png
+  - fileID: 17
+    classID: 28
+    packedSize: 8316
+    offset: 56639760
+    sourceAssetGUID: b8161e470b163bd4980fac1bf2fd003d
+    buildTimeAssetPath: Assets/_Nix/rvc/data/bare.r.png
+  - fileID: 18
+    classID: 28
+    packedSize: 8316
+    offset: 56648080
+    sourceAssetGUID: e1a5977643c0ab14fbda9ec9403aed2d
+    buildTimeAssetPath: Assets/_Nix/rvc/data/bare.a.png
+  - fileID: 19
+    classID: 28
+    packedSize: 699196
+    offset: 56656400
+    sourceAssetGUID: e9d621698d376184abb2f8b402810775
+    buildTimeAssetPath: Assets/Scenes/VRCDefaultWorldScene/GridFloor_udon.png
+  - fileID: 20
+    classID: 28
+    packedSize: 150995076
+    offset: 57355600
+    sourceAssetGUID: eb60d0967eb1cb842bcf011cf569734a
+    buildTimeAssetPath: Assets/_Nix/state_export_2.png
+  - fileID: 21
+    classID: 48
+    packedSize: 17324
+    offset: 208350680
+    sourceAssetGUID: 0000000000000000f000000000000000
+    buildTimeAssetPath: Resources/unity_builtin_extra
+  - fileID: 22
+    classID: 48
+    packedSize: 70104
+    offset: 208368008
+    sourceAssetGUID: 0000000000000000f000000000000000
+    buildTimeAssetPath: Resources/unity_builtin_extra
+  - fileID: 23
+    classID: 48
+    packedSize: 10256
+    offset: 208438112
+    sourceAssetGUID: 0000000000000000f000000000000000
+    buildTimeAssetPath: Resources/unity_builtin_extra
+  - fileID: 24
+    classID: 48
+    packedSize: 5400
+    offset: 208448368
+    sourceAssetGUID: 0d9402df573cc2d41a7b91aba5bc16bb
+    buildTimeAssetPath: Assets/_Nix/rvc/display.shader
+  - fileID: 25
+    classID: 48
+    packedSize: 127724
+    offset: 208453768
+    sourceAssetGUID: 6ee21bb85e36aaa439fa6f9c31141333
+    buildTimeAssetPath: Assets/_Nix/rvc/main.shader
+  - fileID: 26
+    classID: 86
+    packedSize: 260
+    offset: 208581496
+    sourceAssetGUID: cebb0068b90e40246b9bdd23499cf08e
+    buildTimeAssetPath: Assets/_Nix/vm_state_crt.asset
+  - fileID: 27
+    classID: 115
+    packedSize: 96
+    offset: 93008
+    sourceAssetGUID: 4ecd63eff847044b68db9453ce219299
+    buildTimeAssetPath: Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/VRCCore-Editor.dll
+  - fileID: 28
+    classID: 115
+    packedSize: 108
+    offset: 93104
+    sourceAssetGUID: 661092b4961be7145bfbe56e1e62337b
+    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/VRCSDK/Plugins/VRCSDK3.dll
+  - fileID: 29
+    classID: 115
+    packedSize: 84
+    offset: 93216
+    sourceAssetGUID: 45115577ef41a5b4ca741ed302693907
+    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs
+  - fileID: 30
+    classID: 115
+    packedSize: 124
+    offset: 93304
+    sourceAssetGUID: 4f231c4fb786f3946a6b90b886c48677
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/EventSystem/InputModules/StandaloneInputModule.cs
+  - fileID: 31
+    classID: 115
+    packedSize: 100
+    offset: 93432
+    sourceAssetGUID: 76c392e42b5098c458856cdf6ecaaaa1
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/EventSystem/EventSystem.cs
+  - fileID: 32
+    classID: 115
+    packedSize: 124
+    offset: 93536
+    sourceAssetGUID: bf61d954ecb803046953c666facfb904
+    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/ProgramSources/SerializedUdonProgramAsset.cs
+  - fileID: 33
+    classID: 115
+    packedSize: 140
+    offset: 93664
+    sourceAssetGUID: c432a5ed00a04259997c23712bcf2186
+    buildTimeAssetPath: Packages/nadena.dev.ndmf/Runtime/ApplyOnPlayGlobalActivator.cs
+  - fileID: 34
+    classID: 114
+    packedSize: 1800
+    offset: 208581760
+    sourceAssetGUID: a135b7eec7d31fb459da1cc84f76874b
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/17830d157f00b09408e9c38c2091a851.asset
+  - fileID: 35
+    classID: 114
+    packedSize: 2900
+    offset: 208583560
+    sourceAssetGUID: 131d2e861f23d95429e34c4abf54478c
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/566cc00e27d5822449529a3785eae366.asset
+  - fileID: 36
+    classID: 114
+    packedSize: 3132
+    offset: 208586464
+    sourceAssetGUID: b63c3532eeb4afa4fb0ae7379948d5c3
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/ac20da287fc2feb46962b0189761bd1e.asset
+  - fileID: 37
+    classID: 114
+    packedSize: 1720
+    offset: 208589600
+    sourceAssetGUID: 02abf45a4178a784fb8f8ac23de71c68
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/c8df303ceb45ae84f85a11591f741734.asset
+--- !u!1125 &1
+BuildReport:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: build_report_2026-12-19_21-38-33
+  m_Summary:
+    buildStartTime:
+      serializedVersion: 2
+      ticks: 639333126516291046
+    buildGUID: 00000000000000000000000000000000
+    platformName: Win64
+    platformGroupName: Standalone
+    subtarget: 0
+    options: 0
+    assetBundleOptions: 32
+    outputPath: C:/Users/Faust/AppData/Local/Temp/DefaultCompany/Intel_80x86
+    crc: 2009532503
+    totalSize: 23135287
+    totalTimeTicks: 4622355606
+    totalErrors: 0
+    totalWarnings: 15
+    buildType: 2
+    buildResult: 1
+  m_Files:
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-ef804436-e51d-4e94-bbaf-b1baf23bb805.vrcw/BuildPlayer-VRCDefaultWorldScene
+    role: Scene
+    id: 0
+    totalSize: 188724
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-ef804436-e51d-4e94-bbaf-b1baf23bb805.vrcw/BuildPlayer-VRCDefaultWorldScene.sharedAssets
+    role: SharedAssets
+    id: 1
+    totalSize: 208591320
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-ef804436-e51d-4e94-bbaf-b1baf23bb805.vrcw
+    role: AssetBundle
+    id: 2
+    totalSize: 23132171
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-ef804436-e51d-4e94-bbaf-b1baf23bb805.vrcw.manifest
+    role: AssetBundleTextManifest
+    id: 3
+    totalSize: 1809
+  - path: D:/@unitysource/@world/Intel_80x86/Intel_80x86/CAB-ba1407fd303c6e441d8b65ad4805e76c
+    role: ResourcesFile
+    id: 4
+    totalSize: 4292
+  - path: D:/@unitysource/@world/Intel_80x86/Intel_80x86
+    role: ManifestAssetBundle
+    id: 5
+    totalSize: 1091
+  - path: D:/@unitysource/@world/Intel_80x86/Intel_80x86.manifest
+    role: AssetBundleTextManifest
+    id: 6
+    totalSize: 216
+  m_BuildSteps:
+  - stepName: Build Asset Bundles
+    durationTicks: 4622355606
+    depth: 0
+    messages: []
+  - stepName: Calculate asset bundles to be built
+    durationTicks: 65165
+    depth: 1
+    messages: []
+  - stepName: Prebuild Cleanup and Recompile
+    durationTicks: 19791108
+    depth: 1
+    messages: []
+  - stepName: Compile scripts
+    durationTicks: 18857641
+    depth: 2
+    messages: []
+  - stepName: Generate and validate platform script types
+    durationTicks: 768270
+    depth: 2
+    messages: []
+  - stepName: Build Scene AssetBundle(s)
+    durationTicks: 4592421888
+    depth: 1
+    messages: []
+  - stepName: 'Build bundle: scene-standalonewindows64-vrcdefaultworldscene-ef804436-e51d-4e94-bbaf-b1baf23bb805.vrcw'
+    durationTicks: 4586528809
+    depth: 2
+    messages: []
+  - stepName: Verify Build setup
+    durationTicks: 323173
+    depth: 3
+    messages: []
+  - stepName: Prepare assets for target platform
+    durationTicks: 523901
+    depth: 3
+    messages: []
+  - stepName: Prepare splash screen
+    durationTicks: 197710
+    depth: 3
+    messages:
+    - type: 3
+      content: Including Unity Splash Screen logo because 'Show Unity Logo' is enabled.
+  - stepName: Building scenes
+    durationTicks: 7261593
+    depth: 3
+    messages: []
+  - stepName: Building scene Assets/Scenes/VRCDefaultWorldScene.unity
+    durationTicks: 7260976
+    depth: 4
+    messages:
+    - type: 3
+      content: Computed code signatures for 67 scripts of type SerializedUdonProgramAsset
+        in 3ms
+  - stepName: Writing asset files
+    durationTicks: 4383176540
+    depth: 3
+    messages: []
+  - stepName: Packaging assets - archive:/BuildPlayer-VRCDefaultWorldScene/BuildPlayer-VRCDefaultWorldScene.sharedAssets
+    durationTicks: 4383161674
+    depth: 4
+    messages:
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (read_csr_raw) at Assets/_Nix/rvc/src/csr.h(79) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (read_csr_raw) at Assets/_Nix/rvc/src/csr.h(80) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (read_csr_raw) at Assets/_Nix/rvc/src/csr.h(81) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (read_csr_raw) at Assets/_Nix/rvc/src/csr.h(89) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': integer divides may be much slower,
+        try using uints if possible. at Assets/_Nix/rvc/src/emu.h(54) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': integer modulus may be much slower,
+        try using uints if possible. at Assets/_Nix/rvc/src/emu.h(76) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (ins_select) at Assets/_Nix/rvc/src/emu.h(125) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (ins_select) at Assets/_Nix/rvc/src/emu.h(126) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (ins_FormatCSR) at Assets/_Nix/rvc/src/emu.h(198) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (mem_get_cached_or_tex) at Assets/_Nix/rvc/src/mem.h(49) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (mem_get_word) at Assets/_Nix/rvc/src/mem.h(90) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (mem_get_word) at Assets/_Nix/rvc/src/mem.h(150) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (handle_trap) at Assets/_Nix/rvc/src/trap.h(110) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (encode) at Assets/_Nix/rvc/src/types.h(605) (on d3d11)
+
+
+        Compiling
+        Subshader: 0, Pass: CPUTick, Fragment program with <no keywords>
+
+        Platform
+        defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP UNITY_ENABLE_REFLECTION_BUFFERS
+        UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_PBS_USE_BRDF1
+        UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled
+        keywords: SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA
+        UNITY_FRAMEBUFFER_FETCH_AVAILABLE UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS
+        UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2 UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING
+        UNITY_LIGHTMAP_RGBM_ENCODING UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm
+        UNITY_NO_FULL_STANDARD_SHADER UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2
+        UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION UNITY_UNIFIED_SHADER_PRECISION_MODEL
+        UNITY_VIRTUAL_TEXTURING'
+    - type: 2
+      content: 'Shader warning in ''Nix/rvc'': use of potentially uninitialized variable
+        (mem_get_cached_or_tex_from_state_cache_or_mtd) at Assets/_Nix/rvc/src/types.h(919)
+        (on d3d11)
+
+
+        Compiling Subshader: 0, Pass: Commit, Fragment program
+        with <no keywords>
+
+        Platform defines: SHADER_API_DESKTOP UNITY_ENABLE_DETAIL_NORMALMAP
+        UNITY_ENABLE_REFLECTION_BUFFERS UNITY_LIGHTMAP_FULL_HDR UNITY_LIGHT_PROBE_PROXY_VOLUME
+        UNITY_PBS_USE_BRDF1 UNITY_SPECCUBE_BLENDING UNITY_SPECCUBE_BOX_PROJECTION
+        UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS
+
+        Disabled keywords:
+        SHADER_API_GLES30 UNITY_ASTC_NORMALMAP_ENCODING UNITY_COLORSPACE_GAMMA UNITY_FRAMEBUFFER_FETCH_AVAILABLE
+        UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS UNITY_HARDWARE_TIER1 UNITY_HARDWARE_TIER2
+        UNITY_HARDWARE_TIER3 UNITY_LIGHTMAP_DLDR_ENCODING UNITY_LIGHTMAP_RGBM_ENCODING
+        UNITY_METAL_SHADOWS_USE_POINT_FILTERING UNITY_NO_DXT5nm UNITY_NO_FULL_STANDARD_SHADER
+        UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2 UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION
+        UNITY_UNIFIED_SHADER_PRECISION_MODEL UNITY_VIRTUAL_TEXTURING'
+  - stepName: Creating compressed player package
+    durationTicks: 184957281
+    depth: 3
+    messages: []
+  - stepName: Postprocess built player
+    durationTicks: 5003053
+    depth: 3
+    messages: []
+  m_Appendices:
+  - {fileID: 376138420386116438}
+  - {fileID: -8218679167649087761}
+  - {fileID: 8723067178445254489}
+  - {fileID: 9205428308862750185}
+  - {fileID: 8245591682343444790}
+  - {fileID: 1721893853738389063}
+--- !u!668709126 &376138420386116438
+BuiltAssetBundleInfoSet:
+  bundleInfos:
+  - bundleName: scene-standalonewindows64-vrcdefaultworldscene-ef804436-e51d-4e94-bbaf-b1baf23bb805.vrcw
+    bundleArchiveFile: 2
+    packagedFileIndices: 0000000001000000
+  - bundleName: Intel_80x86
+    bundleArchiveFile: 5
+    packagedFileIndices: 04000000
+--- !u!1126 &1721893853738389063
+PackedAssets:
+  m_ShortPath: CAB-ba1407fd303c6e441d8b65ad4805e76c
+  m_Overhead: 4032
+  m_Contents:
+  - fileID: 1
+    classID: 142
+    packedSize: 104
+    offset: 4032
+    sourceAssetGUID: 00000000000000000000000000000000
+    buildTimeAssetPath: AssetBundle Object
+  - fileID: 2
+    classID: 290
+    packedSize: 156
+    offset: 4136
+    sourceAssetGUID: 00000000000000000000000000000000
+    buildTimeAssetPath: 'Built-in AssetBundleManifest: AssetBundleManifest'
+--- !u!1521398425 &8245591682343444790
+VideoBuildInfo:
+  m_VideoClipCount: 0
+  m_IsVideoModuleDisabled: 0
+--- !u!382020655 &8723067178445254489
+PluginBuildInfo:
+  m_RuntimePlugins:
+  - VRC.Udon.VM
+  - VRC.SDK3.Dynamics.PhysBone
+  - VRC.Udon.Security
+  - libvrc_fast_crypto
+  - VRCEconomy
+  - ins
+  - DOTween
+  - VRCSDK3
+  - nunit.framework
+  - VRC.Primitives
+  - uart
+  - VRC.SDK3.Dynamics.Contact
+  - System.Collections.Immutable
+  - VRCCore-Editor
+  - OculusXRPlugin
+  - VRC.Udon.Wrapper
+  - vrc_fast_crypto
+  - VRC.ImageProcessing
+  - Unity.Burst.Unsafe
+  - fb_impl
+  - vrc_image_loader
+  - types
+  - librsync.net
+  - VRC.Core.Isolated
+  - trap
+  - System.Runtime.CompilerServices.Unsafe
+  - OVRPlugin
+  - Newtonsoft.Json
+  - Unity.Collections.LowLevel.ILSupport
+  - csr
+  - mmu
+  - VRC.Udon.Common
+  - VRC.Udon.VRCWrapperModules
+  - VRC.Dynamics
+  - VRCSDKBase
+  - VRC.Utility
+  - portmidi
+  - mem
+  - VRC.Udon.ClientBindings
+  - emu
+  - SDKBase-Legacy
+  - Blake2Sharp
+  - VRC.SDK3.Dynamics.Constraint
+  - System.Text.Encoding.CodePages
+  - cpu
+  - VRC.Billboard
+  - Collections.Pooled
+  - VRC.Primitives.UniTask
+  - AudioPluginOculusSpatializer
+  m_EditorPlugins:
+  - libvrc_image_loader
+  - VRC.Udon.VRCGraphModules
+  - VRC.Udon.EditorBindings
+  - 0Harmony
+  - VRC.SDK3.Dynamics.Contact.Editor
+  - libvrc_shader_compiler_plugin
+  - Mono.Cecil.Pdb
+  - JetBrains.Rider.PathLocator
+  - log4netPlastic
+  - vrc_shader_compiler_plugin
+  - ReportGeneratorMerged
+  - VRCSDKBase-Editor
+  - Unity.Plastic.Newtonsoft.Json
+  - Microsoft.CodeAnalysis.CSharp
+  - VRC.Udon.VRCTypeResolverModules
+  - Unity.Plastic.Antlr3.Runtime
+  - VRCEconomy-Editor
+  - zlib64Plastic
+  - VRC.SDK3.Dynamics.Constraint.Editor
+  - AppleEventIntegration
+  - Mono.Cecil
+  - VRC.Udon.Graph
+  - unityplastic
+  - Unity.Burst.Cecil.Pdb
+  - Mono.Cecil.Rocks
+  - Microsoft.CodeAnalysis
+  - VRC.Udon.Compiler
+  - System.Reflection.Metadata
+  - VRCSDK3-Editor
+  - Mono.Cecil.Mdb
+  - Algolia.Search
+  - DOTweenEditor
+  - Unity.Burst.Cecil.Mdb
+  - liblz4Plastic
+  - Unity.Burst.Cecil
+  - Unity.Burst.Cecil.Rocks
+  - lz4x64Plastic
+  - VRC.SDK3.Dynamics.PhysBone.Editor
+  - VRC.Udon.UAssembly
+--- !u!641289076 &9205428308862750185
+AudioBuildInfo:
+  m_IsAudioDisabled: 0
+  m_AudioClipCount: 0
+  m_AudioMixerCount: 0
