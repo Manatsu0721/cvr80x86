@@ -1,42 +1,111 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!668709126 &-8892462906275763375
+--- !u!668709126 &-9082454378673981893
 BuiltAssetBundleInfoSet:
   bundleInfos:
-  - bundleName: scene-standalonewindows64-vrcdefaultworldscene-9ad43e3c-72f8-4316-8e00-9841b4cb574d.vrcw
+  - bundleName: scene-standalonewindows64-vrcdefaultworldscene-2377fd48-6319-418c-8a65-ca1e5f881ebb.vrcw
     bundleArchiveFile: 3
     packagedFileIndices: 000000000100000002000000
   - bundleName: Intel_80x86
     bundleArchiveFile: 6
     packagedFileIndices: 05000000
---- !u!1126 &-3235806588486972664
-PackedAssets:
-  m_ShortPath: CAB-ba1407fd303c6e441d8b65ad4805e76c
-  m_Overhead: 4032
-  m_Contents:
-  - fileID: 1
-    classID: 142
-    packedSize: 104
-    offset: 4032
-    sourceAssetGUID: 00000000000000000000000000000000
-    buildTimeAssetPath: AssetBundle Object
-  - fileID: 2
-    classID: 290
-    packedSize: 156
-    offset: 4136
-    sourceAssetGUID: 00000000000000000000000000000000
-    buildTimeAssetPath: 'Built-in AssetBundleManifest: AssetBundleManifest'
---- !u!1126 &-2670344764706744037
-PackedAssets:
-  m_ShortPath: BuildPlayer-VRCDefaultWorldScene.resource
-  m_Overhead: 0
-  m_Contents:
-  - fileID: 0
-    classID: 83
-    packedSize: 2176
-    offset: 0
-    sourceAssetGUID: 423598dd621711c43a06d22afbd5a3ae
-    buildTimeAssetPath: Assets/_pi_/_Dial/click_sound.wav
+--- !u!382020655 &-5505209160505786212
+PluginBuildInfo:
+  m_RuntimePlugins:
+  - VRC.Udon.VM
+  - VRC.SDK3.Dynamics.PhysBone
+  - VRC.Udon.Security
+  - libvrc_fast_crypto
+  - VRCEconomy
+  - ins
+  - DOTween
+  - VRCSDK3
+  - nunit.framework
+  - VRC.Primitives
+  - uart
+  - VRC.SDK3.Dynamics.Contact
+  - System.Collections.Immutable
+  - VRCCore-Editor
+  - OculusXRPlugin
+  - VRC.Udon.Wrapper
+  - vrc_fast_crypto
+  - VRC.ImageProcessing
+  - Unity.Burst.Unsafe
+  - fb_impl
+  - vrc_image_loader
+  - types
+  - librsync.net
+  - VRC.Core.Isolated
+  - trap
+  - System.Runtime.CompilerServices.Unsafe
+  - OVRPlugin
+  - Newtonsoft.Json
+  - Unity.Collections.LowLevel.ILSupport
+  - csr
+  - mmu
+  - VRC.Udon.Common
+  - VRC.Udon.VRCWrapperModules
+  - VRC.Dynamics
+  - VRCSDKBase
+  - VRC.Utility
+  - portmidi
+  - mem
+  - VRC.Udon.ClientBindings
+  - emu
+  - SDKBase-Legacy
+  - Blake2Sharp
+  - VRC.SDK3.Dynamics.Constraint
+  - System.Text.Encoding.CodePages
+  - cpu
+  - VRC.Billboard
+  - Collections.Pooled
+  - VRC.Primitives.UniTask
+  - AudioPluginOculusSpatializer
+  m_EditorPlugins:
+  - libvrc_image_loader
+  - VRC.Udon.VRCGraphModules
+  - VRC.Udon.EditorBindings
+  - 0Harmony
+  - VRC.SDK3.Dynamics.Contact.Editor
+  - libvrc_shader_compiler_plugin
+  - Mono.Cecil.Pdb
+  - JetBrains.Rider.PathLocator
+  - log4netPlastic
+  - vrc_shader_compiler_plugin
+  - ReportGeneratorMerged
+  - VRCSDKBase-Editor
+  - Unity.Plastic.Newtonsoft.Json
+  - Microsoft.CodeAnalysis.CSharp
+  - VRC.Udon.VRCTypeResolverModules
+  - Unity.Plastic.Antlr3.Runtime
+  - VRCEconomy-Editor
+  - zlib64Plastic
+  - VRC.SDK3.Dynamics.Constraint.Editor
+  - AppleEventIntegration
+  - Mono.Cecil
+  - VRC.Udon.Graph
+  - unityplastic
+  - Unity.Burst.Cecil.Pdb
+  - Mono.Cecil.Rocks
+  - Microsoft.CodeAnalysis
+  - VRC.Udon.Compiler
+  - System.Reflection.Metadata
+  - VRCSDK3-Editor
+  - Mono.Cecil.Mdb
+  - Algolia.Search
+  - DOTweenEditor
+  - Unity.Burst.Cecil.Mdb
+  - liblz4Plastic
+  - Unity.Burst.Cecil
+  - Unity.Burst.Cecil.Rocks
+  - lz4x64Plastic
+  - VRC.SDK3.Dynamics.PhysBone.Editor
+  - VRC.Udon.UAssembly
+--- !u!641289076 &-2696978345607338736
+AudioBuildInfo:
+  m_IsAudioDisabled: 0
+  m_AudioClipCount: 1
+  m_AudioMixerCount: 0
 --- !u!1125 &1
 BuildReport:
   m_ObjectHideFlags: 0
@@ -47,7 +116,7 @@ BuildReport:
   m_Summary:
     buildStartTime:
       serializedVersion: 2
-      ticks: 639333162228531682
+      ticks: 639333190377131914
     buildGUID: 00000000000000000000000000000000
     platformName: Win64
     platformGroupName: Standalone
@@ -55,34 +124,34 @@ BuildReport:
     options: 0
     assetBundleOptions: 32
     outputPath: C:/Users/Faust/AppData/Local/Temp/DefaultCompany/Intel_80x86
-    crc: 4203408042
-    totalSize: 25417233
-    totalTimeTicks: 294890591
+    crc: 1039417125
+    totalSize: 25419773
+    totalTimeTicks: 284942761
     totalErrors: 0
     totalWarnings: 15
     buildType: 2
     buildResult: 1
   m_Files:
-  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-9ad43e3c-72f8-4316-8e00-9841b4cb574d.vrcw/BuildPlayer-VRCDefaultWorldScene
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-2377fd48-6319-418c-8a65-ca1e5f881ebb.vrcw/BuildPlayer-VRCDefaultWorldScene
     role: Scene
     id: 0
-    totalSize: 299060
-  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-9ad43e3c-72f8-4316-8e00-9841b4cb574d.vrcw/BuildPlayer-VRCDefaultWorldScene.sharedAssets
+    totalSize: 299396
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-2377fd48-6319-418c-8a65-ca1e5f881ebb.vrcw/BuildPlayer-VRCDefaultWorldScene.sharedAssets
     role: SharedAssets
     id: 1
-    totalSize: 226131316
-  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-9ad43e3c-72f8-4316-8e00-9841b4cb574d.vrcw/BuildPlayer-VRCDefaultWorldScene.resource
+    totalSize: 226131428
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-2377fd48-6319-418c-8a65-ca1e5f881ebb.vrcw/BuildPlayer-VRCDefaultWorldScene.resource
     role: StreamingResourceFile
     id: 2
     totalSize: 2176
-  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-9ad43e3c-72f8-4316-8e00-9841b4cb574d.vrcw
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-2377fd48-6319-418c-8a65-ca1e5f881ebb.vrcw
     role: AssetBundle
     id: 3
-    totalSize: 25412633
-  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-9ad43e3c-72f8-4316-8e00-9841b4cb574d.vrcw.manifest
+    totalSize: 25415079
+  - path: D:/@unitysource/@world/Intel_80x86/scene-standalonewindows64-vrcdefaultworldscene-2377fd48-6319-418c-8a65-ca1e5f881ebb.vrcw.manifest
     role: AssetBundleTextManifest
     id: 4
-    totalSize: 3291
+    totalSize: 3385
   - path: D:/@unitysource/@world/Intel_80x86/Intel_80x86/CAB-ba1407fd303c6e441d8b65ad4805e76c
     role: ResourcesFile
     id: 5
@@ -97,64 +166,64 @@ BuildReport:
     totalSize: 216
   m_BuildSteps:
   - stepName: Build Asset Bundles
-    durationTicks: 294890591
+    durationTicks: 284942761
     depth: 0
     messages: []
   - stepName: Calculate asset bundles to be built
-    durationTicks: 137756
+    durationTicks: 151564
     depth: 1
     messages: []
   - stepName: Prebuild Cleanup and Recompile
-    durationTicks: 74223209
+    durationTicks: 58425965
     depth: 1
     messages: []
   - stepName: Compile scripts
-    durationTicks: 73828854
+    durationTicks: 58007709
     depth: 2
     messages: []
   - stepName: Generate and validate platform script types
-    durationTicks: 321488
+    durationTicks: 345325
     depth: 2
     messages: []
   - stepName: Build Scene AssetBundle(s)
-    durationTicks: 190424592
+    durationTicks: 193182753
     depth: 1
     messages: []
-  - stepName: 'Build bundle: scene-standalonewindows64-vrcdefaultworldscene-9ad43e3c-72f8-4316-8e00-9841b4cb574d.vrcw'
-    durationTicks: 188942657
+  - stepName: 'Build bundle: scene-standalonewindows64-vrcdefaultworldscene-2377fd48-6319-418c-8a65-ca1e5f881ebb.vrcw'
+    durationTicks: 191558854
     depth: 2
     messages: []
   - stepName: Verify Build setup
-    durationTicks: 328263
+    durationTicks: 319581
     depth: 3
     messages: []
   - stepName: Prepare assets for target platform
-    durationTicks: 544541
+    durationTicks: 515111
     depth: 3
     messages: []
   - stepName: Prepare splash screen
-    durationTicks: 222682
+    durationTicks: 290356
     depth: 3
     messages:
     - type: 3
       content: Including Unity Splash Screen logo because 'Show Unity Logo' is enabled.
   - stepName: Building scenes
-    durationTicks: 8631160
+    durationTicks: 8243723
     depth: 3
     messages: []
   - stepName: Building scene Assets/Scenes/VRCDefaultWorldScene.unity
-    durationTicks: 8630248
+    durationTicks: 8242892
     depth: 4
     messages:
     - type: 3
       content: Computed code signatures for 71 scripts of type SerializedUdonProgramAsset
-        in 9ms
+        in 4ms
   - stepName: Writing asset files
-    durationTicks: 5744975
+    durationTicks: 5824417
     depth: 3
     messages: []
   - stepName: Packaging assets - archive:/BuildPlayer-VRCDefaultWorldScene/BuildPlayer-VRCDefaultWorldScene.sharedAssets
-    durationTicks: 5727280
+    durationTicks: 5802836
     depth: 4
     messages:
     - type: 2
@@ -473,694 +542,631 @@ BuildReport:
         UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF2 UNITY_PBS_USE_BRDF3 UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION
         UNITY_UNIFIED_SHADER_PRECISION_MODEL UNITY_VIRTUAL_TEXTURING'
   - stepName: Creating compressed player package
-    durationTicks: 168477403
+    durationTicks: 171113425
     depth: 3
     messages: []
   - stepName: Postprocess built player
-    durationTicks: 232929
+    durationTicks: 232601
     depth: 3
     messages: []
   m_Appendices:
-  - {fileID: -8892462906275763375}
-  - {fileID: 4728004444083335004}
-  - {fileID: -2670344764706744037}
-  - {fileID: 8548556915090383945}
-  - {fileID: 2654392952747551476}
-  - {fileID: 6955680841616562733}
-  - {fileID: -3235806588486972664}
---- !u!641289076 &2654392952747551476
-AudioBuildInfo:
-  m_IsAudioDisabled: 0
-  m_AudioClipCount: 1
-  m_AudioMixerCount: 0
---- !u!1126 &4728004444083335004
+  - {fileID: -9082454378673981893}
+  - {fileID: 3196895316757671287}
+  - {fileID: 2658793446009121881}
+  - {fileID: -5505209160505786212}
+  - {fileID: -2696978345607338736}
+  - {fileID: 5537999929433495409}
+  - {fileID: 6708616765204983943}
+--- !u!1126 &2658793446009121881
+PackedAssets:
+  m_ShortPath: BuildPlayer-VRCDefaultWorldScene.resource
+  m_Overhead: 0
+  m_Contents:
+  - fileID: 0
+    classID: 83
+    packedSize: 2176
+    offset: 0
+    sourceAssetGUID: 423598dd621711c43a06d22afbd5a3ae
+    buildTimeAssetPath: Assets/_pi_/_Dial/click_sound.wav
+--- !u!1126 &3196895316757671287
 PackedAssets:
   m_ShortPath: BuildPlayer-VRCDefaultWorldScene.sharedAssets
-  m_Overhead: 114697
+  m_Overhead: 114717
   m_Contents:
   - fileID: 1
     classID: 150
     packedSize: 85
-    offset: 116336
+    offset: 116448
     sourceAssetGUID: 00000000000000000000000000000000
     buildTimeAssetPath: 
   - fileID: 2
     classID: 142
     packedSize: 212
-    offset: 116424
+    offset: 116536
     sourceAssetGUID: 00000000000000000000000000000000
     buildTimeAssetPath: 
   - fileID: 3
     classID: 21
     packedSize: 912
-    offset: 116640
+    offset: 116752
     sourceAssetGUID: efb739fb0f1b06f418e5e58a072ccb9e
     buildTimeAssetPath: Assets/Scenes/VRCDefaultWorldScene/GridFloor_udon.mat
   - fileID: 4
     classID: 21
     packedSize: 696
-    offset: 117552
+    offset: 117664
     sourceAssetGUID: f0b09e9322105974bb4babff1dd45ca2
     buildTimeAssetPath: Assets/Scenes/VRCDefaultWorldScene/SKY_UdonLab.mat
   - fileID: 5
     classID: 21
     packedSize: 1464
-    offset: 118248
+    offset: 118360
     sourceAssetGUID: 8d3d8704dc0acc64ababc7c4712d3cb7
     buildTimeAssetPath: Assets/_Nix/vm_mat.mat
   - fileID: 6
     classID: 21
     packedSize: 616
-    offset: 119712
+    offset: 119824
     sourceAssetGUID: fd12d6ead7a0c4e4a876c1fcbaa21919
     buildTimeAssetPath: Assets/_Nix/vm_state_display_mat.mat
   - fileID: 7
     classID: 21
     packedSize: 912
-    offset: 120328
+    offset: 120440
     sourceAssetGUID: 770850b698b0e114ebe85dbece72c395
     buildTimeAssetPath: Assets/_pi_/_Dial/Dial Material.mat
   - fileID: 8
     classID: 21
     packedSize: 148
-    offset: 121240
+    offset: 121352
     sourceAssetGUID: 79f72428ef5a94f44a224932dfc8bc22
     buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/Fonts/RobotoSlab-Bold.ttf
   - fileID: 9
     classID: 28
     packedSize: 21972
-    offset: 121392
+    offset: 121504
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 10
     classID: 28
     packedSize: 5584
-    offset: 143368
+    offset: 143480
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 11
     classID: 28
     packedSize: 5588
-    offset: 148952
+    offset: 149064
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 12
     classID: 28
     packedSize: 21964
-    offset: 154544
+    offset: 154656
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 13
     classID: 28
     packedSize: 21976
-    offset: 176512
+    offset: 176624
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 14
     classID: 28
     packedSize: 5584
-    offset: 198488
+    offset: 198600
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 15
     classID: 28
     packedSize: 16516
-    offset: 204072
+    offset: 204184
     sourceAssetGUID: 1858994c71dcff74a8dae2fa6fd99b87
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_raytrace.r.png
   - fileID: 16
     classID: 28
     packedSize: 14123132
-    offset: 220592
+    offset: 220704
     sourceAssetGUID: 3493f7528e90c83459c3da7ad8df1c6a
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.g.png
   - fileID: 17
     classID: 28
     packedSize: 14123132
-    offset: 14343728
+    offset: 14343840
     sourceAssetGUID: 3ae072c7edbd89642952bc3bf59dbc83
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.b.png
   - fileID: 18
     classID: 28
     packedSize: 16516
-    offset: 28466864
+    offset: 28466976
     sourceAssetGUID: 3bf894a2e77cb69469206f7a9f8688b4
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_raytrace.g.png
   - fileID: 19
     classID: 28
     packedSize: 14123132
-    offset: 28483384
+    offset: 28483496
     sourceAssetGUID: 3e8b18a896196e34f908356152183b5d
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.r.png
   - fileID: 20
     classID: 28
     packedSize: 1065092
-    offset: 42606520
+    offset: 42606632
     sourceAssetGUID: 49256c8592afa9540a43d2657daf85df
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_payload.g.png
   - fileID: 21
     classID: 28
     packedSize: 8316
-    offset: 43671616
+    offset: 43671728
     sourceAssetGUID: 4af0049370f6afa41b8233f89186f171
     buildTimeAssetPath: Assets/_Nix/rvc/data/bare.g.png
   - fileID: 22
     classID: 28
     packedSize: 8316
-    offset: 43679936
+    offset: 43680048
     sourceAssetGUID: 4c9d5f02a55e80848bcf79927b7f02b3
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.b.png
   - fileID: 23
     classID: 28
     packedSize: 1081476
-    offset: 43688256
+    offset: 43688368
     sourceAssetGUID: 516e44629a803a848af8df6ab2a0bbf2
     buildTimeAssetPath: Assets/_Nix/rvc/data/mprv_payload.b.png
   - fileID: 24
     classID: 28
     packedSize: 2097284
-    offset: 44769736
+    offset: 44769848
     sourceAssetGUID: 528bfeb01354be94c829b91b0be31547
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/linux_payload.b.png
   - fileID: 25
     classID: 28
     packedSize: 14123132
-    offset: 46867024
+    offset: 46867136
     sourceAssetGUID: 623a4d94f4925cc43ac5b58f51eab204
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/rootfs.a.png
   - fileID: 26
     classID: 28
     packedSize: 2097284
-    offset: 60990160
+    offset: 60990272
     sourceAssetGUID: 628d8f9225c4fdc458d3a7250cd33bd4
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/linux_payload.r.png
   - fileID: 27
     classID: 28
     packedSize: 2097284
-    offset: 63087448
+    offset: 63087560
     sourceAssetGUID: 63b2abc10de218b449d9664d25a91e73
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/linux_payload.a.png
   - fileID: 28
     classID: 28
     packedSize: 2097284
-    offset: 65184736
+    offset: 65184848
     sourceAssetGUID: 6a990bd617015f1428733a2f526e1c0f
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/linux_payload.g.png
   - fileID: 29
     classID: 28
     packedSize: 8316
-    offset: 67282024
+    offset: 67282136
     sourceAssetGUID: 6b4ce7b6fa11b5f4b8133fd58be4e862
     buildTimeAssetPath: Assets/_Nix/rvc/data/bare.b.png
   - fileID: 30
     classID: 28
     packedSize: 128
-    offset: 67290344
+    offset: 67290456
     sourceAssetGUID: 79f72428ef5a94f44a224932dfc8bc22
     buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/Fonts/RobotoSlab-Bold.ttf
   - fileID: 31
     classID: 28
     packedSize: 252
-    offset: 67290472
+    offset: 67290584
     sourceAssetGUID: 8492e90aad408bd479586d821c1567dc
     buildTimeAssetPath: Assets/_pi_/_Dial/Colors.png
   - fileID: 32
     classID: 28
     packedSize: 16516
-    offset: 67290728
+    offset: 67290840
     sourceAssetGUID: 87381497abe61cd43b35f48a628a8a0b
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_raytrace.b.png
   - fileID: 33
     classID: 28
     packedSize: 8316
-    offset: 67307248
+    offset: 67307360
     sourceAssetGUID: 8c5c09ea7dd038a479903123a2d44e6b
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.r.png
   - fileID: 34
     classID: 28
     packedSize: 1065092
-    offset: 67315568
+    offset: 67315680
     sourceAssetGUID: 8cdc701c68cfcd242a983e0d72622bad
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_payload.a.png
   - fileID: 35
     classID: 28
     packedSize: 8316
-    offset: 68380664
+    offset: 68380776
     sourceAssetGUID: 9f20f03e60d52a54fa937b3aaddb8b6d
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.a.png
   - fileID: 36
     classID: 28
     packedSize: 1065092
-    offset: 68388984
+    offset: 68389096
     sourceAssetGUID: a2241fe0d717dbb46a81a1e7dff0b547
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_payload.r.png
   - fileID: 37
     classID: 28
     packedSize: 1081476
-    offset: 69454080
+    offset: 69454192
     sourceAssetGUID: ab433076acfb89848aa3a9fa4f80f5bb
     buildTimeAssetPath: Assets/_Nix/rvc/data/mprv_payload.r.png
   - fileID: 38
     classID: 28
     packedSize: 8316
-    offset: 70535560
+    offset: 70535672
     sourceAssetGUID: ae4a4c8d48256a54d911bdd382e9b0da
     buildTimeAssetPath: Assets/_Nix/rvc/data-net/dts.g.png
   - fileID: 39
     classID: 28
     packedSize: 8316
-    offset: 70543880
+    offset: 70543992
     sourceAssetGUID: b8161e470b163bd4980fac1bf2fd003d
     buildTimeAssetPath: Assets/_Nix/rvc/data/bare.r.png
   - fileID: 40
     classID: 28
     packedSize: 1081476
-    offset: 70552200
+    offset: 70552312
     sourceAssetGUID: b833a327056815b44a9dd8d9408c075a
     buildTimeAssetPath: Assets/_Nix/rvc/data/mprv_payload.g.png
   - fileID: 41
     classID: 28
     packedSize: 98436
-    offset: 71633680
+    offset: 71633792
     sourceAssetGUID: c0d9b6ff0d8bdc34da1bdb65e080f8a6
     buildTimeAssetPath: Assets/_Nix/RvcDebugBuffer.png
   - fileID: 42
     classID: 28
     packedSize: 1081476
-    offset: 71732120
+    offset: 71732232
     sourceAssetGUID: c28c200fc8d0f7a40be9f0486222a088
     buildTimeAssetPath: Assets/_Nix/rvc/data/mprv_payload.a.png
   - fileID: 43
     classID: 28
     packedSize: 1065092
-    offset: 72813600
+    offset: 72813712
     sourceAssetGUID: e1566ef1f5f3a1041a9ec31cb1eee116
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_payload.b.png
   - fileID: 44
     classID: 28
     packedSize: 8316
-    offset: 73878696
+    offset: 73878808
     sourceAssetGUID: e1a5977643c0ab14fbda9ec9403aed2d
     buildTimeAssetPath: Assets/_Nix/rvc/data/bare.a.png
   - fileID: 45
     classID: 28
     packedSize: 16516
-    offset: 73887016
+    offset: 73887128
     sourceAssetGUID: e2b9c15c2023e3d48b2ed8b993f717d1
     buildTimeAssetPath: Assets/_Nix/rvc/data/rust_raytrace.a.png
   - fileID: 46
     classID: 28
     packedSize: 699196
-    offset: 73903536
+    offset: 73903648
     sourceAssetGUID: e9d621698d376184abb2f8b402810775
     buildTimeAssetPath: Assets/Scenes/VRCDefaultWorldScene/GridFloor_udon.png
   - fileID: 47
     classID: 28
     packedSize: 150995076
-    offset: 74602736
+    offset: 74602848
     sourceAssetGUID: eb60d0967eb1cb842bcf011cf569734a
     buildTimeAssetPath: Assets/_Nix/state_export_2.png
   - fileID: 48
     classID: 43
     packedSize: 20964
-    offset: 225597816
+    offset: 225597928
     sourceAssetGUID: f9068dfae0d2f92489ced2a9423b70b7
     buildTimeAssetPath: Assets/_pi_/_Dial/dial_fbx.fbx
   - fileID: 49
     classID: 43
     packedSize: 17952
-    offset: 225618784
+    offset: 225618896
     sourceAssetGUID: 3c38791b405792d47997b1f177853a80
     buildTimeAssetPath: Assets/_pi_/_Dial/dial2_fbx.fbx
   - fileID: 50
     classID: 43
     packedSize: 17784
-    offset: 225636736
+    offset: 225636848
     sourceAssetGUID: 9396ee9179c58e240b897fb2fa651d0b
     buildTimeAssetPath: Assets/_pi_/_Dial/dial3_fbx.fbx
   - fileID: 51
     classID: 43
     packedSize: 17728
-    offset: 225654520
+    offset: 225654632
     sourceAssetGUID: f9068dfae0d2f92489ced2a9423b70b7
     buildTimeAssetPath: Assets/_pi_/_Dial/dial_fbx.fbx
   - fileID: 52
     classID: 48
     packedSize: 17324
-    offset: 225672248
+    offset: 225672360
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 53
     classID: 48
     packedSize: 70104
-    offset: 225689576
+    offset: 225689688
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 54
     classID: 48
     packedSize: 10256
-    offset: 225759680
+    offset: 225759792
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 55
     classID: 48
     packedSize: 5400
-    offset: 225769936
+    offset: 225770048
     sourceAssetGUID: 0d9402df573cc2d41a7b91aba5bc16bb
     buildTimeAssetPath: Assets/_Nix/rvc/display.shader
   - fileID: 56
     classID: 48
     packedSize: 127724
-    offset: 225775336
+    offset: 225775448
     sourceAssetGUID: 6ee21bb85e36aaa439fa6f9c31141333
     buildTimeAssetPath: Assets/_Nix/rvc/main.shader
   - fileID: 57
     classID: 83
     packedSize: 156
-    offset: 225903064
+    offset: 225903176
     sourceAssetGUID: 423598dd621711c43a06d22afbd5a3ae
     buildTimeAssetPath: Assets/_pi_/_Dial/click_sound.wav
   - fileID: 58
     classID: 84
     packedSize: 92
-    offset: 225903224
+    offset: 225903336
     sourceAssetGUID: e33729d34c6969d4abf57f63fd08aaf3
     buildTimeAssetPath: Assets/_Nix/debug_cam_rt.renderTexture
   - fileID: 59
     classID: 86
     packedSize: 260
-    offset: 225903320
+    offset: 225903432
     sourceAssetGUID: cebb0068b90e40246b9bdd23499cf08e
     buildTimeAssetPath: Assets/_Nix/vm_state_crt.asset
   - fileID: 60
     classID: 115
-    packedSize: 96
-    offset: 114416
-    sourceAssetGUID: 4ecd63eff847044b68db9453ce219299
-    buildTimeAssetPath: Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/VRCCore-Editor.dll
-  - fileID: 61
-    classID: 115
-    packedSize: 116
-    offset: 114512
+    packedSize: 92
+    offset: 114432
     sourceAssetGUID: 661092b4961be7145bfbe56e1e62337b
     buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/VRCSDK/Plugins/VRCSDK3.dll
+  - fileID: 61
+    classID: 115
+    packedSize: 96
+    offset: 114528
+    sourceAssetGUID: 4ecd63eff847044b68db9453ce219299
+    buildTimeAssetPath: Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/VRCCore-Editor.dll
   - fileID: 62
     classID: 115
-    packedSize: 108
-    offset: 114632
+    packedSize: 116
+    offset: 114624
     sourceAssetGUID: 661092b4961be7145bfbe56e1e62337b
     buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/VRCSDK/Plugins/VRCSDK3.dll
   - fileID: 63
     classID: 115
-    packedSize: 92
+    packedSize: 108
     offset: 114744
-    sourceAssetGUID: 0cd44c1031e13a943bb63640046fad76
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Layout/CanvasScaler.cs
+    sourceAssetGUID: 661092b4961be7145bfbe56e1e62337b
+    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/VRCSDK/Plugins/VRCSDK3.dll
   - fileID: 64
     classID: 115
-    packedSize: 84
-    offset: 114840
-    sourceAssetGUID: 0d0b652f32a2cc243917e4028fa0f046
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Dropdown.cs
+    packedSize: 92
+    offset: 114856
+    sourceAssetGUID: 0cd44c1031e13a943bb63640046fad76
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Layout/CanvasScaler.cs
   - fileID: 65
     classID: 115
-    packedSize: 92
-    offset: 114928
-    sourceAssetGUID: 1aa08ab6e0800fa44ae55d278d1423e3
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/ScrollRect.cs
+    packedSize: 84
+    offset: 114952
+    sourceAssetGUID: 0d0b652f32a2cc243917e4028fa0f046
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Dropdown.cs
   - fileID: 66
     classID: 115
     packedSize: 92
-    offset: 115024
-    sourceAssetGUID: 2a4db7a114972834c8e4117be1d82ba3
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Scrollbar.cs
+    offset: 115040
+    sourceAssetGUID: 1aa08ab6e0800fa44ae55d278d1423e3
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/ScrollRect.cs
   - fileID: 67
     classID: 115
-    packedSize: 76
-    offset: 115120
-    sourceAssetGUID: 31a19414c41e5ae4aae2af33fee712f6
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Mask.cs
+    packedSize: 92
+    offset: 115136
+    sourceAssetGUID: 2a4db7a114972834c8e4117be1d82ba3
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Scrollbar.cs
   - fileID: 68
     classID: 115
-    packedSize: 84
-    offset: 115200
-    sourceAssetGUID: 45115577ef41a5b4ca741ed302693907
-    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs
+    packedSize: 76
+    offset: 115232
+    sourceAssetGUID: 31a19414c41e5ae4aae2af33fee712f6
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Mask.cs
   - fileID: 69
     classID: 115
-    packedSize: 124
-    offset: 115288
-    sourceAssetGUID: 4f231c4fb786f3946a6b90b886c48677
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/EventSystem/InputModules/StandaloneInputModule.cs
+    packedSize: 84
+    offset: 115312
+    sourceAssetGUID: 45115577ef41a5b4ca741ed302693907
+    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs
   - fileID: 70
     classID: 115
-    packedSize: 76
-    offset: 115416
-    sourceAssetGUID: 5f7201a12d95ffc409449d95f23cf332
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Text.cs
+    packedSize: 124
+    offset: 115400
+    sourceAssetGUID: 4f231c4fb786f3946a6b90b886c48677
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/EventSystem/InputModules/StandaloneInputModule.cs
   - fileID: 71
     classID: 115
-    packedSize: 84
-    offset: 115496
-    sourceAssetGUID: 67db9e8f0e2ae9c40bc1e2b64352a6b4
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Slider.cs
+    packedSize: 76
+    offset: 115528
+    sourceAssetGUID: 5f7201a12d95ffc409449d95f23cf332
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Text.cs
   - fileID: 72
     classID: 115
-    packedSize: 100
-    offset: 115584
-    sourceAssetGUID: 76c392e42b5098c458856cdf6ecaaaa1
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/EventSystem/EventSystem.cs
+    packedSize: 84
+    offset: 115608
+    sourceAssetGUID: 67db9e8f0e2ae9c40bc1e2b64352a6b4
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Slider.cs
   - fileID: 73
     classID: 115
-    packedSize: 84
-    offset: 115688
-    sourceAssetGUID: 9085046f02f69544eb97fd06b6048fe2
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Toggle.cs
+    packedSize: 100
+    offset: 115696
+    sourceAssetGUID: 76c392e42b5098c458856cdf6ecaaaa1
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/EventSystem/EventSystem.cs
   - fileID: 74
     classID: 115
-    packedSize: 124
-    offset: 115776
-    sourceAssetGUID: bf61d954ecb803046953c666facfb904
-    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/ProgramSources/SerializedUdonProgramAsset.cs
+    packedSize: 84
+    offset: 115800
+    sourceAssetGUID: 9085046f02f69544eb97fd06b6048fe2
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Toggle.cs
   - fileID: 75
     classID: 115
-    packedSize: 140
-    offset: 115904
-    sourceAssetGUID: c432a5ed00a04259997c23712bcf2186
-    buildTimeAssetPath: Packages/nadena.dev.ndmf/Runtime/ApplyOnPlayGlobalActivator.cs
+    packedSize: 124
+    offset: 115888
+    sourceAssetGUID: bf61d954ecb803046953c666facfb904
+    buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/ProgramSources/SerializedUdonProgramAsset.cs
   - fileID: 76
     classID: 115
-    packedSize: 100
-    offset: 116048
-    sourceAssetGUID: dc42784cf147c0c48a680349fa168899
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/GraphicRaycaster.cs
+    packedSize: 140
+    offset: 116016
+    sourceAssetGUID: c432a5ed00a04259997c23712bcf2186
+    buildTimeAssetPath: Packages/nadena.dev.ndmf/Runtime/ApplyOnPlayGlobalActivator.cs
   - fileID: 77
     classID: 115
-    packedSize: 84
-    offset: 116152
-    sourceAssetGUID: fe87c0e1cc204ed48ad3b37840f39efc
-    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Image.cs
+    packedSize: 100
+    offset: 116160
+    sourceAssetGUID: dc42784cf147c0c48a680349fa168899
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/GraphicRaycaster.cs
   - fileID: 78
     classID: 115
+    packedSize: 84
+    offset: 116264
+    sourceAssetGUID: fe87c0e1cc204ed48ad3b37840f39efc
+    buildTimeAssetPath: Packages/com.unity.ugui/Runtime/UI/Core/Image.cs
+  - fileID: 79
+    classID: 115
     packedSize: 92
-    offset: 116240
+    offset: 116352
     sourceAssetGUID: 661092b4961be7145bfbe56e1e62337b
     buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/VRCSDK/Plugins/VRCSDK3.dll
-  - fileID: 79
+  - fileID: 80
     classID: 128
     packedSize: 170746
-    offset: 225903584
+    offset: 225903696
     sourceAssetGUID: 79f72428ef5a94f44a224932dfc8bc22
     buildTimeAssetPath: Packages/com.vrchat.worlds/Runtime/Udon/Fonts/RobotoSlab-Bold.ttf
-  - fileID: 80
-    classID: 213
-    packedSize: 624
-    offset: 226074336
-    sourceAssetGUID: 0000000000000000f000000000000000
-    buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 81
     classID: 213
-    packedSize: 568
-    offset: 226074960
+    packedSize: 624
+    offset: 226074448
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 82
     classID: 213
-    packedSize: 572
-    offset: 226075528
+    packedSize: 568
+    offset: 226075072
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 83
     classID: 213
-    packedSize: 632
-    offset: 226076104
+    packedSize: 572
+    offset: 226075640
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 84
     classID: 213
-    packedSize: 544
-    offset: 226076736
+    packedSize: 632
+    offset: 226076216
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 85
     classID: 213
-    packedSize: 516
-    offset: 226077280
+    packedSize: 544
+    offset: 226076848
     sourceAssetGUID: 0000000000000000f000000000000000
     buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 86
-    classID: 114
-    packedSize: 1436
-    offset: 226077800
-    sourceAssetGUID: 682b096221174a143b66c428600ab488
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/151287bc17337e140a9267d65b905017.asset
+    classID: 213
+    packedSize: 516
+    offset: 226077392
+    sourceAssetGUID: 0000000000000000f000000000000000
+    buildTimeAssetPath: Resources/unity_builtin_extra
   - fileID: 87
     classID: 114
-    packedSize: 1800
-    offset: 226079240
-    sourceAssetGUID: a135b7eec7d31fb459da1cc84f76874b
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/17830d157f00b09408e9c38c2091a851.asset
+    packedSize: 1436
+    offset: 226077912
+    sourceAssetGUID: 682b096221174a143b66c428600ab488
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/151287bc17337e140a9267d65b905017.asset
   - fileID: 88
     classID: 114
-    packedSize: 21364
-    offset: 226081040
-    sourceAssetGUID: 20aed15ff1c94b0449d5445fef4ef40f
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/2c946f88bdb3ec94593852e93003b117.asset
+    packedSize: 1800
+    offset: 226079352
+    sourceAssetGUID: a135b7eec7d31fb459da1cc84f76874b
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/17830d157f00b09408e9c38c2091a851.asset
   - fileID: 89
     classID: 114
-    packedSize: 2720
-    offset: 226102408
-    sourceAssetGUID: 543d437adadfbf24085b9381ed8d75fd
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/4ae4a0e40c47621469a19968e15c1a65.asset
+    packedSize: 21364
+    offset: 226081152
+    sourceAssetGUID: 20aed15ff1c94b0449d5445fef4ef40f
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/2c946f88bdb3ec94593852e93003b117.asset
   - fileID: 90
     classID: 114
-    packedSize: 2900
-    offset: 226105128
-    sourceAssetGUID: 131d2e861f23d95429e34c4abf54478c
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/566cc00e27d5822449529a3785eae366.asset
+    packedSize: 2720
+    offset: 226102520
+    sourceAssetGUID: 543d437adadfbf24085b9381ed8d75fd
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/4ae4a0e40c47621469a19968e15c1a65.asset
   - fileID: 91
     classID: 114
-    packedSize: 10868
-    offset: 226108032
-    sourceAssetGUID: 049461c1713a831419f19450f871e357
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/65088335e29edbe46ac6a7c7909a560b.asset
+    packedSize: 2900
+    offset: 226105240
+    sourceAssetGUID: 131d2e861f23d95429e34c4abf54478c
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/566cc00e27d5822449529a3785eae366.asset
   - fileID: 92
     classID: 114
-    packedSize: 6820
-    offset: 226118904
-    sourceAssetGUID: 4dd061c8fe02310418bf55a35f3e58e1
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/8c616d737aeab2c44a64763eb46d4cfd.asset
+    packedSize: 10868
+    offset: 226108144
+    sourceAssetGUID: 049461c1713a831419f19450f871e357
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/65088335e29edbe46ac6a7c7909a560b.asset
   - fileID: 93
     classID: 114
-    packedSize: 2504
-    offset: 226125728
-    sourceAssetGUID: 6d681519d11a08e4894726e334448a52
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/91416f0a7f156b94d8ed44c96a216d13.asset
+    packedSize: 6820
+    offset: 226119016
+    sourceAssetGUID: 4dd061c8fe02310418bf55a35f3e58e1
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/8c616d737aeab2c44a64763eb46d4cfd.asset
   - fileID: 94
     classID: 114
-    packedSize: 1720
-    offset: 226128232
-    sourceAssetGUID: 02abf45a4178a784fb8f8ac23de71c68
-    buildTimeAssetPath: Assets/SerializedUdonPrograms/c8df303ceb45ae84f85a11591f741734.asset
+    packedSize: 2504
+    offset: 226125840
+    sourceAssetGUID: 6d681519d11a08e4894726e334448a52
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/91416f0a7f156b94d8ed44c96a216d13.asset
   - fileID: 95
     classID: 114
+    packedSize: 1720
+    offset: 226128344
+    sourceAssetGUID: 02abf45a4178a784fb8f8ac23de71c68
+    buildTimeAssetPath: Assets/SerializedUdonPrograms/c8df303ceb45ae84f85a11591f741734.asset
+  - fileID: 96
+    classID: 114
     packedSize: 1364
-    offset: 226129952
+    offset: 226130064
     sourceAssetGUID: b234ea4f62ff21340afd08174d3b0332
     buildTimeAssetPath: Assets/SerializedUdonPrograms/ec09ab0943a811149aad596e62d34b75.asset
---- !u!1521398425 &6955680841616562733
+--- !u!1521398425 &5537999929433495409
 VideoBuildInfo:
   m_VideoClipCount: 0
   m_IsVideoModuleDisabled: 0
---- !u!382020655 &8548556915090383945
-PluginBuildInfo:
-  m_RuntimePlugins:
-  - VRC.Udon.VM
-  - VRC.SDK3.Dynamics.PhysBone
-  - VRC.Udon.Security
-  - libvrc_fast_crypto
-  - VRCEconomy
-  - ins
-  - DOTween
-  - VRCSDK3
-  - nunit.framework
-  - VRC.Primitives
-  - uart
-  - VRC.SDK3.Dynamics.Contact
-  - System.Collections.Immutable
-  - VRCCore-Editor
-  - OculusXRPlugin
-  - VRC.Udon.Wrapper
-  - vrc_fast_crypto
-  - VRC.ImageProcessing
-  - Unity.Burst.Unsafe
-  - fb_impl
-  - vrc_image_loader
-  - types
-  - librsync.net
-  - VRC.Core.Isolated
-  - trap
-  - System.Runtime.CompilerServices.Unsafe
-  - OVRPlugin
-  - Newtonsoft.Json
-  - Unity.Collections.LowLevel.ILSupport
-  - csr
-  - mmu
-  - VRC.Udon.Common
-  - VRC.Udon.VRCWrapperModules
-  - VRC.Dynamics
-  - VRCSDKBase
-  - VRC.Utility
-  - portmidi
-  - mem
-  - VRC.Udon.ClientBindings
-  - emu
-  - SDKBase-Legacy
-  - Blake2Sharp
-  - VRC.SDK3.Dynamics.Constraint
-  - System.Text.Encoding.CodePages
-  - cpu
-  - VRC.Billboard
-  - Collections.Pooled
-  - VRC.Primitives.UniTask
-  - AudioPluginOculusSpatializer
-  m_EditorPlugins:
-  - libvrc_image_loader
-  - VRC.Udon.VRCGraphModules
-  - VRC.Udon.EditorBindings
-  - 0Harmony
-  - VRC.SDK3.Dynamics.Contact.Editor
-  - libvrc_shader_compiler_plugin
-  - Mono.Cecil.Pdb
-  - JetBrains.Rider.PathLocator
-  - log4netPlastic
-  - vrc_shader_compiler_plugin
-  - ReportGeneratorMerged
-  - VRCSDKBase-Editor
-  - Unity.Plastic.Newtonsoft.Json
-  - Microsoft.CodeAnalysis.CSharp
-  - VRC.Udon.VRCTypeResolverModules
-  - Unity.Plastic.Antlr3.Runtime
-  - VRCEconomy-Editor
-  - zlib64Plastic
-  - VRC.SDK3.Dynamics.Constraint.Editor
-  - AppleEventIntegration
-  - Mono.Cecil
-  - VRC.Udon.Graph
-  - unityplastic
-  - Unity.Burst.Cecil.Pdb
-  - Mono.Cecil.Rocks
-  - Microsoft.CodeAnalysis
-  - VRC.Udon.Compiler
-  - System.Reflection.Metadata
-  - VRCSDK3-Editor
-  - Mono.Cecil.Mdb
-  - Algolia.Search
-  - DOTweenEditor
-  - Unity.Burst.Cecil.Mdb
-  - liblz4Plastic
-  - Unity.Burst.Cecil
-  - Unity.Burst.Cecil.Rocks
-  - lz4x64Plastic
-  - VRC.SDK3.Dynamics.PhysBone.Editor
-  - VRC.Udon.UAssembly
+--- !u!1126 &6708616765204983943
+PackedAssets:
+  m_ShortPath: CAB-ba1407fd303c6e441d8b65ad4805e76c
+  m_Overhead: 4032
+  m_Contents:
+  - fileID: 1
+    classID: 142
+    packedSize: 104
+    offset: 4032
+    sourceAssetGUID: 00000000000000000000000000000000
+    buildTimeAssetPath: AssetBundle Object
+  - fileID: 2
+    classID: 290
+    packedSize: 156
+    offset: 4136
+    sourceAssetGUID: 00000000000000000000000000000000
+    buildTimeAssetPath: 'Built-in AssetBundleManifest: AssetBundleManifest'
